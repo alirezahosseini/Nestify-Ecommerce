@@ -8,6 +8,7 @@ import {
 import { AnimatePresence, motion } from "framer-motion";
 import LoadingScreen from "./components/LoadingScreen";
 import Layout from "./components/Layout";
+import StudioPill from "./components/StudioPill";
 import { CartProvider } from "./hooks/useCart";
 import Home from "./pages/Home";
 import Shop from "./pages/Shop";
@@ -92,6 +93,7 @@ function AppContent() {
           <AnimatedRoutes />
         </Layout>
       </div>
+      {loadComplete && <StudioPill />}
     </>
   );
 }
